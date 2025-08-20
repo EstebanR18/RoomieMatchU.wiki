@@ -1,5 +1,5 @@
-🏠[Home](Home)  
+## 🏠[Home](Home)
 
-<h3>📑 Modelo Conceptual</h3>  
-- [Enunciado del proyecto](Enunciado-del-proyecto)  
-- [Modelo Conceptual](Modelo-Conceptual)  
+## 📑 Modelo Conceptual
+- [Enunciado del proyecto](Enunciado-del-proyecto)
+- [Modelo Conceptual](Modelo-Conceptual)
