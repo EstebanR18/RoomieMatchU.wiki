@@ -1,5 +1,3 @@
-## 📑 Enunciado del Proyecto  
-
 Luis y Valentina son estudiantes universitarios que se mudaron recientemente a una ciudad diferente para continuar con sus estudios. Ambos buscan compartir apartamento con otras personas para reducir gastos y encontrar un ambiente de convivencia agradable. Sin embargo, han tenido dificultades para encontrar compañeros de habitación que sean compatibles con sus hábitos, horarios y estilo de vida.  
 
 Para solucionar este problema, surge la idea de crear **RoomieMatchU**, una aplicación que permita a los usuarios registrarse y crear un perfil con información relevante como: nombre, correo, hábitos de convivencia, presupuesto disponible, preferencias de ubicación, entre otros aspectos.  
