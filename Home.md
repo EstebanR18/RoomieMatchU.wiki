@@ -12,4 +12,4 @@
 
 RoomieMatchU es un proyecto enfocado en conectar personas y ayudar a encontrar compañeros de habitación compatibles de forma fácil y segura.  
 
-👉 Please use the sidebar to navigate around the wiki.
+👉 Por favor, utiliza la barra lateral para navegar por la wiki.
