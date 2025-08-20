@@ -1,4 +1,4 @@
-- [🏠 Home](Home)  
+[🏠 Home](Home)  
 
 ## 📑 Modelo Conceptual  
 - [Enunciado del proyecto](Enunciado-del-proyecto)  
