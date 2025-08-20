@@ -1,1 +1,1 @@
-La wiki está en construcción (WIP). Si tienes sugerencias o comentarios, no dudes en escribirnos!
+La wiki está en construcción. Si tienes sugerencias o comentarios, no dudes en escribirnos!
