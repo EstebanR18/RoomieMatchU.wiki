@@ -2,8 +2,8 @@
 
 ## 👥 Integrantes  
 
-| Nombre       | Correo                 | Rol                     |
-|--------------|------------------------|-------------------------|
-| Juan Pérez   | juan.perez@example.com | Desarrollador Backend   |
-| María Gómez  | maria.gomez@example.com| Desarrolladora Frontend |
-| Luis Riaño   | luis.riano@example.com | Líder de Proyecto       |
+| Nombre                          | Correo                          | Rol          |
+|---------------------------------|---------------------------------|--------------|
+| Luis Esteban Riaño Montiel      | lrianom2@ucentral.edu.co        | Desarrollador |
+| Valentina Rodriguez Casallas    | vrodriguezc1@ucentral.edu.co    | Desarrollador |
+| Vinni                           | vinni9@gmail.com                | Asesor        |
