@@ -73,9 +73,9 @@
 
 ---
 
-# 📋 Especificación de campos – Crear Perfil (RoomieMatchU)
+## 📋 Especificación de campos – Crear Perfil (RoomieMatchU)
 
-## 1. Datos personales
+### 1. Datos personales
 
 | Campo              | Tipo de dato   | Validación                                    | Obligatorio |
 |--------------------|---------------|-----------------------------------------------|-------------|
@@ -87,7 +87,7 @@
 
 ---
 
-## 2. Hábitos de convivencia
+### 2. Hábitos de convivencia
 
 | Campo            | Tipo de dato   | Validación / Opciones                          | Obligatorio |
 |------------------|---------------|-----------------------------------------------|-------------|
@@ -100,7 +100,7 @@
 
 ---
 
-## 3. Presupuesto
+### 3. Presupuesto
 
 | Campo                     | Tipo de dato | Validación                         | Obligatorio |
 |---------------------------|--------------|------------------------------------|-------------|
@@ -110,7 +110,7 @@
 
 ---
 
-## 4. Zona preferida
+### 4. Zona preferida
 
 | Campo                  | Tipo de dato | Validación                         | Obligatorio |
 |------------------------|--------------|------------------------------------|-------------|
@@ -120,7 +120,7 @@
 
 ---
 
-## 5. Foto de perfil
+### 5. Foto de perfil
 
 | Campo          | Tipo de dato | Validación                         | Obligatorio |
 |----------------|--------------|------------------------------------|-------------|
@@ -128,7 +128,7 @@
 
 ---
 
-## 📌 Validaciones globales
+### 📌 Validaciones globales
 
 - Correo debe ser **único** en el sistema.  
 - Edad mínima: **18 años**.  
