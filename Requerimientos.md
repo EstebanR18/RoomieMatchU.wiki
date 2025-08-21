@@ -70,40 +70,69 @@
 | RB-02 | Mensajería habilitada solo con solicitud mutua aceptada. | Luis |
 | RB-03 | Bloqueo elimina visibilidad mutua. | Luis |
 | RB-04 | Solo se muestra zona aproximada, no dirección exacta. | Valentina |
-| RB-05 | Solicitudes pendientes caducan a los 30 días. | Luis |
 
 ---
 
-## 👩‍💻 Asignación por integrante
+# 📋 Especificación de campos – Crear Perfil (RoomieMatchU)
 
-### Luis (Backend/Datos/Seguridad)
-- RF-02, RF-05, RF-07, RF-09, RF-10, RF-12, RF-16, RF-18, RF-20  
-- RNF-01/02/03/04/07/08/09  
-- ALG-01/02/03  
-- RB-02/03/05  
+## 1. Datos personales
 
-### Valentina (Frontend/UX/Accesibilidad)
-- RF-01, RF-03, RF-04, RF-06, RF-08, RF-11, RF-13, RF-15, RF-17, RF-19  
-- RNF-05/06/10  
-- ALG-04  
-- RB-01/04  
-
-### Vinni (Asesor)
-- Revisión de RF-12, RF-13, RF-14, RF-19, RF-20  
-- Supervisión de RNF seguridad/privacidad/accesibilidad  
-- Seguimiento de riesgos y validación de demo  
+| Campo              | Tipo de dato   | Validación                                    | Obligatorio |
+|--------------------|---------------|-----------------------------------------------|-------------|
+| Nombre completo    | Texto          | Máx. 100 caracteres                           | ✅ Sí |
+| Correo electrónico | Texto (email) | Formato email, único en el sistema             | ✅ Sí |
+| Edad               | Entero        | Rango 18–40                                   | ✅ Sí |
+| Género             | Selección     | Opciones: Masculino / Femenino / Otro / Prefiero no decir | ❌ No |
+| Teléfono           | Numérico      | 10 dígitos                                    | ❌ No |
 
 ---
 
-## 🧪 Criterios de aceptación (ejemplos)
+## 2. Hábitos de convivencia
 
-1. **RF-07 Recomendaciones**  
-   *Dado* un usuario con perfil mínimo, *cuando* abre “Para ti”, *entonces* ve al menos 10 perfiles ordenados por score y cada tarjeta muestra 3 coincidencias clave.
+| Campo            | Tipo de dato   | Validación / Opciones                          | Obligatorio |
+|------------------|---------------|-----------------------------------------------|-------------|
+| Horario de sueño | Selección     | Madrugador / Nocturno / Flexible               | ✅ Sí |
+| Limpieza y orden | Escala        | Escala 1–5 (1: desordenado – 5: muy ordenado)  | ✅ Sí |
+| Mascotas         | Selección     | Sí tengo / No tengo / Me gustaría / No me gustan | ✅ Sí |
+| Fuma             | Booleano      | Sí / No                                       | ✅ Sí |
+| Consume alcohol  | Booleano      | Sí / No                                       | ❌ No |
+| Estilo de vida   | Selección     | Tranquilo / Social / Mixto                     | ✅ Sí |
 
-2. **RF-10 Mensajería**  
-   *Dado* un match confirmado, *cuando* envía un mensaje, *entonces* el receptor lo ve en ≤ 2s y ambos pueden continuar el hilo.
+---
 
-3. **RF-06 Filtros**  
-   *Dado* un filtro por presupuesto y zona, *cuando* aplica, *entonces* la lista devuelve solo perfiles que cumplan ambos criterios y muestra el conteo de resultados.
+## 3. Presupuesto
+
+| Campo                     | Tipo de dato | Validación                         | Obligatorio |
+|---------------------------|--------------|------------------------------------|-------------|
+| Presupuesto mínimo mensual | Numérico (COP) | Mayor a 0                           | ✅ Sí |
+| Presupuesto máximo mensual | Numérico (COP) | Mayor o igual al mínimo             | ✅ Sí |
+| Incluye servicios          | Booleano      | Sí / No                             | ❌ No |
+
+---
+
+## 4. Zona preferida
+
+| Campo                  | Tipo de dato | Validación                         | Obligatorio |
+|------------------------|--------------|------------------------------------|-------------|
+| Ciudad                 | Texto        | Máx. 50 caracteres                 | ✅ Sí |
+| Zona/Barrio            | Texto/Lista  | Selección de barrios/zona           | ✅ Sí |
+| Distancia máxima campus | Numérico (km) | Rango 0–20                          | ❌ No |
+
+---
+
+## 5. Foto de perfil
+
+| Campo          | Tipo de dato | Validación                         | Obligatorio |
+|----------------|--------------|------------------------------------|-------------|
+| Imagen de perfil | Archivo (JPG/PNG) | Máx. 2MB, formato válido | ✅ Sí (para habilitar recomendaciones) |
+
+---
+
+## 📌 Validaciones globales
+
+- Correo debe ser **único** en el sistema.  
+- Edad mínima: **18 años**.  
+- Presupuesto máximo ≥ presupuesto mínimo.  
+- Foto obligatoria para acceder a recomendaciones.  
 
 ---
