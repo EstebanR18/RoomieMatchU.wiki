@@ -1,5 +1,4 @@
-<img src="https://github.com/user-attachments/assets/446515db-cc84-4f83-a035-3ddce3f1a0a6#gh-light-mode-only" width="600" />
-<img src="https://github.com/user-attachments/assets/8e193ead-4e8c-45a5-95e2-1fc476c3c593#gh-dark-mode-only" width="600" />
+![Clase UML](https://github.com/user-attachments/assets/446515db-cc84-4f83-a035-3ddce3f1a0a6)
 
 | Concepto              | Descripción                                                                 | Observaciones |
 |------------------------|-----------------------------------------------------------------------------|---------------|
