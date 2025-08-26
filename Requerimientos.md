@@ -11,19 +11,19 @@
 
 | Código | Descripción | Responsable (Rol) | Usuario funcional |
 |--------|-------------|--------------------|-------------------|
-| RF-01 | Registro de cuenta con email, nombre y validación por correo. | Valentina | UF1, UF2 |
-| RF-02 | Autenticación (login/logout) y recuperación de contraseña por email. | Luis | UF2 |
+| RF-01 | Registrar cuenta con email, nombre y validación por correo. | Valentina | UF1, UF2 |
+| RF-02 | Autenticar (login/logout) y recuperar contraseña por email. | Luis | UF2 |
 | RF-03 | La aplicación debe preguntar: "¿Buscas roomie con quien compartir tu lugar?" o "¿Buscas roomie con lugar?". Según la opción, se mostrará un formulario de perfil adaptado. | Luis | UF1, UF2 |
 | RF-04 | Crear perfil: datos personales, hábitos de convivencia, presupuesto, zona preferida, foto. | Valentina | UF2 |
 | RF-05 | Editar perfil: actualizar cualquier campo del perfil. | Valentina | UF2 |
 | RF-06 | Eliminar perfil: baja lógica con opción de reactivación. | Luis | UF2 |
-| RF-07 | Búsqueda con filtros: por nombre, presupuesto, ubicación, hábitos. | Valentina | UF2 |
+| RF-07 | Buscar con filtros: por nombre, presupuesto, ubicación, hábitos. | Valentina | UF2 |
 | RF-08 | Visualizar recomendaciones generadas por algoritmo de compatibilidad. | Luis | UF2 |
 | RF-09 | Ver detalle de perfil recomendado con coincidencias destacadas. | Valentina | UF2 |
 | RF-10 | Enviar solicitud de conexión a otro usuario. | Luis | UF2 |
-| RF-11 | Mensajería uno-a-uno entre usuarios con solicitud aceptada. | Luis | UF2 |
+| RF-11 | Enviar mensaje uno-a-uno entre usuarios con solicitud aceptada. | Luis | UF2 |
 | RF-12 | Guardar coincidencias (favoritos) y listado de contactos potenciales. | Valentina | UF2 |
-| RF-13 | Reporte/bloqueo de usuario por conducta inapropiada. | Luis | UF2 |
+| RF-13 | Reportar o bloquear usuario por conducta inapropiada. | Luis | UF2 |
 | RF-14 | Cerrar coincidencia (marcar como “ya encontré roomie”). | Valentina | UF2 |
 | RF-15 | Ver términos y políticas de uso y aceptación. | Valentina | UF1, UF2 |
 
