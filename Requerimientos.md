@@ -1,9 +1,8 @@
 ## 🎯 Actores / Usuarios funcionales
-
-- **UF1 – Invitado**: visitante no autenticado.  
-- **UF2 – Estudiante/Joven profesional**: usuario registrado que busca roomie.  
-- **UF3 – Sistema**: servicios y backend.  
-- **UF4 – Asesor**: rol de revisión y calidad (no opera la app).  
+ 
+- **UF1 – Estudiante/Joven profesional**: usuario registrado que busca roomie.  
+- **UF2 – Sistema**: servicios y backend.  
+- **UF3 – Asesor**: rol de revisión y calidad (no opera la app).  
 
 ---
 
@@ -11,36 +10,36 @@
 
 | Código | Descripción | Responsable (Rol) | Usuario funcional |
 |--------|-------------|--------------------|-------------------|
-| RF-01 | Registrar cuenta con email, nombre y validación por correo. | Valentina | UF1, UF2 |
-| RF-02 | Autenticar (login/logout) y recuperar contraseña por email. | Luis | UF2 |
-| RF-03 | La aplicación debe preguntar: "¿Buscas roomie con quien compartir tu lugar?" o "¿Buscas roomie con lugar?". Según la opción, se mostrará un formulario de perfil adaptado. | Luis | UF1, UF2 |
-| RF-04 | Crear perfil: datos personales, hábitos de convivencia, presupuesto, zona preferida, foto. | Valentina | UF2 |
-| RF-05 | Editar perfil: actualizar cualquier campo del perfil. | Valentina | UF2 |
-| RF-06 | Eliminar perfil: baja lógica con opción de reactivación. | Luis | UF2 |
-| RF-07 | Buscar con filtros: por nombre, presupuesto, ubicación, hábitos. | Valentina | UF2 |
-| RF-08 | Visualizar recomendaciones generadas por algoritmo de compatibilidad. | Luis | UF2 |
-| RF-09 | Ver detalle de perfil recomendado con coincidencias destacadas. | Valentina | UF2 |
-| RF-10 | Enviar solicitud de conexión a otro usuario. | Luis | UF2 |
-| RF-11 | Enviar mensaje uno-a-uno entre usuarios con solicitud aceptada. | Luis | UF2 |
-| RF-12 | Guardar coincidencias (favoritos) y listado de contactos potenciales. | Valentina | UF2 |
-| RF-13 | Reportar o bloquear usuario por conducta inapropiada. | Luis | UF2 |
-| RF-14 | Cerrar coincidencia (marcar como “ya encontré roomie”). | Valentina | UF2 |
+| RF-01 | Registrar cuenta con email, nombre y validación por correo. | Valentina | UF1 |
+| RF-02 | Autenticar (login/logout) y recuperar contraseña por email. | Luis | UF1 |
+| RF-03 | La aplicación debe preguntar: "¿Buscas roomie con quien compartir tu lugar?" o "¿Buscas roomie con lugar?". Según la opción, se mostrará un formulario de perfil adaptado. | Luis | UF1 |
+| RF-04 | Crear perfil: datos personales, hábitos de convivencia, presupuesto, zona preferida, foto. | Valentina | UF1 |
+| RF-05 | Editar perfil: actualizar cualquier campo del perfil. | Valentina | UF1 |
+| RF-06 | Eliminar perfil: baja lógica con opción de reactivación. | Luis | UF1 |
+| RF-07 | Buscar con filtros: por nombre, presupuesto, ubicación, hábitos. | Valentina | UF1 |
+| RF-08 | Visualizar recomendaciones generadas por algoritmo de compatibilidad. | Luis | UF1 |
+| RF-09 | Ver detalle de perfil recomendado con coincidencias destacadas. | Valentina | UF1 |
+| RF-10 | Enviar solicitud de conexión a otro usuario. | Luis | UF1 |
+| RF-11 | Enviar mensaje uno-a-uno entre usuarios con solicitud aceptada. | Luis | UF1 |
+| RF-12 | Guardar coincidencias (favoritos) y listado de contactos potenciales. | Valentina | UF1 |
+| RF-13 | Reportar o bloquear usuario por conducta inapropiada. | Luis | UF1 |
+| RF-14 | Cerrar coincidencia (marcar como “ya encontré roomie”). | Valentina | UF1 |
 ---
 
 ## ⚙️ Requerimientos no funcionales (RNF)
 
 | Código | Descripción | Responsable (Rol) | Usuario funcional |
 |--------|-------------|-------------------|-------------------|
-| RNF-01 | Disponibilidad 99% horario académico (L–S 7:00–22:00). | Luis | UF2 |
-| RNF-02 | Búsquedas y recomendaciones < 2s para 5k perfiles. | Luis | UF2 |
-| RNF-03 | Seguridad: hash de contraseñas (bcrypt/argon2), JWT. | Luis | UF2 |
-| RNF-04 | Privacidad: datos personales cifrados en tránsito (HTTPS). | Luis | UF2 |
-| RNF-05 | Usabilidad: UI responsive, ≤ 3 toques para enviar solicitud. | Valentina | UF2 |
-| RNF-06 | Accesibilidad: contraste AA, labels, focus visible. | Valentina | UF2 |
-| RNF-07 | Mantenibilidad: API REST con versionado `/v1`. | Luis | UF3 |
-| RNF-08 | Escalabilidad: paginación y carga diferida de tarjetas. | Luis | UF2 |
-| RNF-09 | Auditabilidad: logs de autenticación, solicitudes y bloqueos. | Luis | UF3 |
-| RNF-10 | Calidad: pruebas unitarias (≥60%), pruebas de usabilidad. | Valentina | UF2 |
+| RNF-01 | Disponibilidad 99% horario académico (L–S 7:00–22:00). | Luis | UF1 |
+| RNF-02 | Búsquedas y recomendaciones < 2s para 5k perfiles. | Luis | UF1 |
+| RNF-03 | Seguridad: hash de contraseñas (bcrypt/argon2), JWT. | Luis | UF1 |
+| RNF-04 | Privacidad: datos personales cifrados en tránsito (HTTPS). | Luis | UF1 |
+| RNF-05 | Usabilidad: UI responsive, ≤ 3 toques para enviar solicitud. | Valentina | UF1 |
+| RNF-06 | Accesibilidad: contraste AA, labels, focus visible. | Valentina | UF1 |
+| RNF-07 | Mantenibilidad: API REST con versionado `/v1`. | Luis | UF1 |
+| RNF-08 | Escalabilidad: paginación y carga diferida de tarjetas. | Luis | UF1 |
+| RNF-09 | Auditabilidad: logs de autenticación, solicitudes y bloqueos. | Luis | UF1 |
+| RNF-10 | Calidad: pruebas unitarias (≥60%), pruebas de usabilidad. | Valentina | UF1 |
 
 ---
 
@@ -48,10 +47,10 @@
 
 | Código | Descripción | Responsable | Usuario funcional |
 |--------|-------------|-------------|-------------------|
-| ALG-01 | Definir modelo de compatibilidad (score 0–100) con pesos: hábitos (40%), presupuesto (30%), zona (20%), horarios (10%). | Luis | UF3 |
-| ALG-02 | Normalizar campos y calcular similitud (coseno/Jaccard para tags). | Luis | UF3 |
-| ALG-03 | Exponer endpoint `/matches?userId=:id&limit=20` con orden por score. | Luis | UF2 |
-| ALG-04 | UI muestra tarjetas con badges de coincidencia (ej. “No fuma”, “Madrugador”). | Valentina | UF2 |
+| ALG-01 | Definir modelo de compatibilidad (score 0–100) con pesos: hábitos (40%), presupuesto (30%), zona (20%), horarios (10%). | Luis | UF2 |
+| ALG-02 | Normalizar campos y calcular similitud (coseno/Jaccard para tags). | Luis | UF2 |
+| ALG-03 | Exponer endpoint `/matches?userId=:id&limit=20` con orden por score. | Luis | UF1 |
+| ALG-04 | UI muestra tarjetas con badges de coincidencia (ej. “No fuma”, “Madrugador”). | Valentina | UF1 |
 
 ---
 
