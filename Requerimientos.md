@@ -25,8 +25,6 @@
 | RF-12 | Guardar coincidencias (favoritos) y listado de contactos potenciales. | Valentina | UF2 |
 | RF-13 | Reportar o bloquear usuario por conducta inapropiada. | Luis | UF2 |
 | RF-14 | Cerrar coincidencia (marcar como “ya encontré roomie”). | Valentina | UF2 |
-| RF-15 | Ver términos y políticas de uso y aceptación. | Valentina | UF1, UF2 |
-
 ---
 
 ## ⚙️ Requerimientos no funcionales (RNF)
