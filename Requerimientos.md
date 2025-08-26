@@ -1,4 +1,4 @@
-## 🎯 Actores / Usuarios funcionales
+## Actores / Usuarios funcionales
  
 - **UF1 – Estudiante/Joven profesional**: usuario registrado que busca roomie.  
 - **UF2 – Sistema**: servicios y backend.  
@@ -6,7 +6,7 @@
 
 ---
 
-## ✅ Requerimientos funcionales (RF)
+## Requerimientos funcionales (RF)
 
 | Código | Descripción | Responsable (Rol) | Usuario funcional |
 |--------|-------------|--------------------|-------------------|
@@ -27,7 +27,7 @@
 
 ---
 
-## ⚙️ Requerimientos no funcionales (RNF)
+## Requerimientos no funcionales (RNF)
 
 | Código | Descripción | Responsable (Rol) | Usuario funcional |
 |--------|-------------|-------------------|-------------------|
@@ -44,7 +44,7 @@
 
 ---
 
-## 🧮 Algoritmo de compatibilidad
+## Algoritmo de compatibilidad
 
 | Código | Descripción | Responsable | Usuario funcional |
 |--------|-------------|-------------|-------------------|
@@ -55,7 +55,7 @@
 
 ---
 
-## 📜 Reglas de negocio (RB)
+## Reglas de negocio (RB)
 
 | Código | Regla | Responsable |
 |--------|-------|-------------|
@@ -66,9 +66,9 @@
 
 ---
 
-## 📋 Especificación de campos – Crear Perfil (RoomieMatchU)
+## Especificación de campos – Crear Perfil (RoomieMatchU)
 
-### 🏠 Perfil A – “Tengo lugar y busco roomie”
+### Perfil A – “Tengo lugar y busco roomie”
 
 ### 1. Datos personales
 | Campo              | Tipo de dato   | Validación                                    | Obligatorio |
@@ -157,7 +157,7 @@
 
 ---
 
-### 📌 Validaciones globales
+### Validaciones globales
 
 - Correo debe ser **único** en el sistema.  
 - Edad mínima: **18 años**.  
