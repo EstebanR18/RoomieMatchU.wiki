@@ -1,6 +1,6 @@
 ## Actores / Usuarios funcionales
  
-- **UF1 – Cliente**: usuario registrado que puede ser Arrendador o Arrendatario.  
+- **UF1 – Arrendador/Arrendatario**: Usuario registrado que puede publicar o buscar habitaciones.  
 - **UF2 – Sistema**: servicios y backend.  
 - **UF3 – Asesor**: rol de revisión y calidad (no opera la app).  
 
