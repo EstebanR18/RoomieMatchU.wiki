@@ -1,8 +1,9 @@
 ## Actores / Usuarios funcionales
  
-- **UF1 – Estudiante/Joven profesional**: usuario registrado que busca roomie.  
+- **UF1 – Cliente**: usuario registrado que puede ser Arrendador o Arrendatario.  
 - **UF2 – Sistema**: servicios y backend.  
 - **UF3 – Asesor**: rol de revisión y calidad (no opera la app).  
+
 
 ---
 
