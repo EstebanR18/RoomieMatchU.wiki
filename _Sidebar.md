@@ -6,4 +6,4 @@
 - [Modelo Conceptual](Modelo-Conceptual)
 ---
 ### 🔍 Análisis
-- [Requerimientos](Requerimientos)
+- [Requerimientos Funcionales](Requerimientos-Funcionales)
