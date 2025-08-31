@@ -1,6 +1,8 @@
-# Proyecto: RoomieMatchU  
+# Proyecto: RoomieMatchU 
 
-## 👥 Integrantes  
+RoomieMatchU es un proyecto enfocado en conectar personas y ayudar a encontrar compañeros de habitación compatibles de forma fácil y segura. 
+
+## Integrantes  
 
 | Nombre                          | Correo                          | Rol           |
 |---------------------------------|---------------------------------|---------------|
@@ -10,6 +12,3 @@
 
 ---
 
-RoomieMatchU es un proyecto enfocado en conectar personas y ayudar a encontrar compañeros de habitación compatibles de forma fácil y segura.  
-
-👉 Por favor, utiliza la barra lateral para navegar por la wiki.
