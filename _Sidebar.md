@@ -7,3 +7,4 @@
 ---
 ### 🔍 Análisis
 - [Requerimientos Funcionales](Requerimientos-Funcionales)
+- [Historias de Usuario](Historias-de-Usuario)
