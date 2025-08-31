@@ -1,6 +1,6 @@
 | Código | Nombre | Descripción | Responsable |
 |--------|--------|-------------|-------------|
-| [HU001](url) | Registrar cuenta con datos básicos | Como usuario quiero registrar mi cuenta ingresando nombre completo, correo, teléfono, usuario y contraseña para poder acceder a la aplicación. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | Valentina |
+| [HU001](https://github.com/EstebanR18/RoomieMatchU/wiki/HU%E2%80%900001) | Registrar cuenta con datos básicos | Como usuario quiero registrar mi cuenta ingresando nombre completo, correo, teléfono, usuario y contraseña para poder acceder a la aplicación. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | Valentina |
 | [HU002](url) | Validar unicidad de correo y usuario | Como usuario quiero que el sistema valide si mi correo y nombre de usuario ya existen para evitar duplicados en la base de datos. Esta HU es necesaria pues garantiza la integridad de los datos. | Valentina |
 | [HU003](url) | Iniciar sesión | Como usuario quiero iniciar sesión ingresando usuario y contraseña para poder acceder a mi cuenta. Esta HU es necesaria pues permite acceso seguro a la aplicación. | Valentina |
 | [HU004](url) | Recuperar contraseña por correo | Como usuario quiero recuperar mi contraseña solicitando el enlace al correo registrado para poder restablecerla. Esta HU es necesaria pues brinda continuidad en el acceso al sistema. | Valentina |
