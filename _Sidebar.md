@@ -6,5 +6,5 @@
 - [Modelo Conceptual](Modelo-Conceptual)
 ---
 ### 🔍 Análisis
-- [Requerimientos Funcionales](Requerimientos-Funcionales)
+- [Requerimientos Funcionales](Requerimientos)
 - [Historias de Usuario](Historias-de-Usuario)
