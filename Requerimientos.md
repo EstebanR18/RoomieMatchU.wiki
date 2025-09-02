@@ -12,9 +12,8 @@
 | RF-08 | Recibir solicitudes en el chat, visualizar notificación en el listado de conversaciones y acceder al perfil del solicitante; mostrar estado inicial de la conversación como “Esperando respuesta” hasta que el usuario decida aceptar o rechazar. | Usuario en búsqueda de lugar / Usuario con lugar disponible | Cliente |
 | RF-09 | Aceptar o rechazar solicitudes recibidas desde el chat: al aceptar, habilitar la conversación en tiempo real y registrar el match como coincidencia activa; al rechazar, bloquear comunicación con el usuario y retirar la solicitud de la lista. | Usuario en búsqueda de lugar / Usuario con lugar disponible | Cliente |
 | RF-10 | Chatear en tiempo real con usuarios con coincidencias aceptadas, acceder al listado de chats desde el menú superior, visualizar historial de mensajes, enviar y recibir mensajes instantáneos; mantener bloqueo de conversación si la solicitud aún no ha sido aceptada por ambos. | Usuario en búsqueda de lugar / Usuario con lugar disponible | Cliente |
-| RF-11 | Guardar coincidencias marcando perfiles como favoritos con un botón de corazón o desmarcarlos posteriormente en la misma sección. | Usuario en búsqueda de lugar / Usuario con lugar disponible | Cliente |
-| RF-12 | Reportar usuario seleccionando la opción de reporte en el perfil o chat, especificar motivo en formulario y bloquear la conexión para impedir comunicación futura. | Usuario en búsqueda de lugar / Usuario con lugar disponible | Cliente |
-| RF-13 | Cerrar coincidencia seleccionando la opción “Ya encontré roomie” desde el perfil; marcar coincidencia como finalizada y ocultar perfil de recomendaciones. | Usuario en búsqueda de lugar / Usuario con lugar disponible | Cliente |
+| RF-11 | Reportar usuario seleccionando la opción de reporte en el perfil o chat, especificar motivo en formulario y bloquear la conexión para impedir comunicación futura. | Usuario en búsqueda de lugar / Usuario con lugar disponible | Cliente |
+| RF-12 | Cerrar coincidencia seleccionando la opción “Ya encontré roomie” desde el perfil; marcar coincidencia como finalizada y ocultar perfil de recomendaciones. | Usuario en búsqueda de lugar / Usuario con lugar disponible | Cliente |
 
 ---
 
