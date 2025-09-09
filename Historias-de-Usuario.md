@@ -11,4 +11,4 @@
 | [HU009](HU‐009) | Bloquear usuario | Como usuario del sistema quiero bloquear a otros usuarios con los que no quiero interactuar, Para que el usuario bloqueado no pueda enviarme solicitudes ni contactarme de ninguna manera. |
 | [HU010](HU‐010) | Asignar estado "Ya tengo Roomie" al usuario | Como usuario del sistema quiero marcar en mi perfil la opción “Ya encontré roomie” para finalizar coincidencias y dejar de aparecer en las recomendaciones. |
 | [HU011](HU‐011) | Eliminar cuenta registrada | Como usuario del sistema quiero eliminar mi cuenta para que mis datos personales sean eliminados de la plataforma.  |
-| [HU011](HU‐012) | Ofertar un lugar | Como usuario con perfil “Tengo un lugar” quiero ofertar mi lugar diligenciando información obligatoria (ubicación, precio, fotos, descripción, reglas de convivencia, servicios incluidos), para publicarlo en la aplicación.  |
+| [HU012](HU‐012) | Ofertar un lugar | Como usuario con perfil “Tengo un lugar” quiero ofertar mi lugar diligenciando información obligatoria (ubicación, precio, fotos, descripción, reglas de convivencia, servicios incluidos), para publicarlo en la aplicación.  |
