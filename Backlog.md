@@ -2,7 +2,7 @@
 
 | Código | HU                              | PHU* | Sprint 1 | Sprint 2 | Sprint 3 |
 |--------|---------------------------------|------|----------|----------|----------|
-| HU001  | Registro de usuario             | 5    | X        |          |          |
+| [HU001](HU-001)| Registro de usuario             | 5    | X        |          |          |
 | HU002  | Inicio de sesión                | 3    | X        |          |          |
 | HU003  | Recuperar y cambiar contraseña  | 3    |          | X        |          |
 | HU004  | Asignar perfil al usuario       | 8    |          | X        |          |
