@@ -82,7 +82,7 @@
 |-----|-------------------------------------------------------|-----------------|
 | 2.1 | Diseñar formulario de inicio de sesión                | 2               |
 | 2.2 | Programar lógica de autenticación con correo y contraseña | 3               |
-| 2.3 | Implementar persistencia de sesión (token/jwt o FirebaseAuth) | 4               |
+| 2.3 | Implementar persistencia de sesión                    | 4               |
 | 2.4 | Manejar errores de credenciales inválidas             | 2               |
 | 2.5 | Pruebas unitarias de login                            | 2               |
 |     | **Subtotal HU002:**                                   | **13 horas**    |
