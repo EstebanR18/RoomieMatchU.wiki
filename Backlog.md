@@ -15,7 +15,80 @@
 | [HU011](HU‐011) | Eliminar cuenta registrada      | 3    |          |          |          |          | X        |
 
 
-# Sprint Backlogs
+# Tareas
+
+## HU001 – Registro de usuario
+
+| ID  | Actividad                                                      | Horas Estimadas |
+|-----|----------------------------------------------------------------|-----------------|
+| 1.1 | Diseñar formulario de registro con campos: nombre, correo, teléfono, usuario, contraseña | 3               |
+| 1.2 | Implementar validación de correo y usuario únicos en la BD     | 4               |
+| 1.3 | Programar lógica de registro y encriptación de contraseña      | 4               |
+| 1.4 | Crear pantalla de confirmación/éxito de registro               | 2               |
+| 1.5 | Manejar errores de registro (correo repetido, contraseña inválida) | 2               |
+| 1.6 | Pruebas unitarias y de integración                             | 2               |
+|     | **Subtotal HU001:**                                            | **17 horas**    |
+
+## HU002 – Inicio de sesión
+
+| ID  | Actividad                                             | Horas Estimadas |
+|-----|-------------------------------------------------------|-----------------|
+| 2.1 | Diseñar formulario de inicio de sesión                | 2               |
+| 2.2 | Programar lógica de autenticación con correo y contraseña | 3               |
+| 2.3 | Implementar persistencia de sesión                    | 4               |
+| 2.4 | Manejar errores de credenciales inválidas             | 2               |
+| 2.5 | Pruebas unitarias de login                            | 2               |
+|     | **Subtotal HU002:**                                   | **13 horas**    |
+
+## HU003 – Recuperar y cambiar contraseña
+
+| ID  | Actividad                                             | Horas Estimadas |
+|-----|-------------------------------------------------------|-----------------|
+| 3.1 | Crear formulario para solicitar recuperación de contraseña | 2               |
+| 3.2 | Implementar envío de enlace al correo registrado      | 3               |
+| 3.3 | Crear formulario para nueva contraseña desde enlace   | 3               |
+| 3.4 | Validar seguridad de contraseña nueva                 | 2               |
+| 3.5 | Pruebas de recuperación                               | 2               |
+|     | **Subtotal HU003:**                                   | **12 horas**    |
+
+## HU004 – Asignar perfil al usuario
+
+| ID  | Actividad                                             | Horas Estimadas |
+|-----|-------------------------------------------------------|-----------------|
+| 4.1 | Diseñar formulario de perfil con campos obligatorios y opcionales | 3               |
+| 4.2 | Implementar carga de foto de perfil                   | 3               |
+| 4.3 | Validar edad, presupuesto y ubicación                 | 3               |
+| 4.4 | Guardar perfil en la BD                               | 3               |
+| 4.5 | Pruebas de validación de perfil                       | 2               |
+|     | **Subtotal HU004:**                                   | **14 horas**    |
+
+## HU005 – Editar perfil personal
+
+| ID  | Actividad                                             | Horas Estimadas |
+|-----|-------------------------------------------------------|-----------------|
+| 5.1 | Crear opción para editar información personal         | 2               |
+| 5.2 | Programar actualización de perfil en BD               | 3               |
+| 5.3 | Implementar eliminación de cuenta desde perfil        | 3               |
+| 5.4 | Validar permisos de usuario                           | 2               |
+| 5.5 | Pruebas de edición/eliminación                        | 2               |
+|     | **Subtotal HU005:**                                   | **12 horas**    |
+
+## HU006 – Explorar perfiles recomendados
+
+| ID  | Actividad                                             | Horas Estimadas |
+|-----|-------------------------------------------------------|-----------------|
+| 6.1 | Diseñar interfaz de exploración de perfiles           | 3               |
+| 6.2 | Programar lógica de recomendación (filtros y coincidencias) | 4               |
+| 6.3 | Implementar tarjetas con foto, etiquetas y detalles básicos | 3               |
+| 6.4 | Crear botones de interacción (aceptar, rechazar, retroceder) | 3               |
+| 6.5 | Pruebas de navegación e interacción                   | 3               |
+|     | **Subtotal HU006:**                                   | **16 horas**    |
+
+## HU007 – Notificaciones de solicitud de Roomie
+
+| ID  | Actividad                                             | Horas Estimadas |
+|-----|-------------------------------------------------------|-----------------|
+| 7.1 | Implementar envío de notificación push# Sprint Backlogs
 
 ## Sprint 1: Autenticación y Onboarding
 **Objetivo:** Establecer la base de la aplicación permitiendo a los usuarios crear una cuenta y acceder al sistema de forma segura.
@@ -137,6 +210,37 @@
 | ID  | Actividad                                             | Horas Estimadas |
 |-----|-------------------------------------------------------|-----------------|
 | 7.1 | Implementar envío de notificación push al enviar solicitud | 3               |
+| 7.2 | Programar recepción de notificación en el dispositivo | 3               |
+| 7.3 | Diseñar pantalla/listado de solicitudes recibidas     | 3               |
+| 7.4 | Integrar solicitudes con el perfil del usuario        | 3               |
+| 7.5 | Pruebas de notificaciones                             | 2               |
+|     | **Subtotal HU007:**                                   | **14 horas**    |
+
+## HU008 – Chat en tiempo real
+
+| ID  | Actividad                                             | Horas Estimadas |
+|-----|-------------------------------------------------------|-----------------|
+| 8.1 | Diseñar interfaz de chat (lista + campo de texto)     | 3               |
+| 8.2 | Implementar envío y recepción de mensajes en tiempo real (WebSocket/Firebase) | 5               |
+| 8.3 | Guardar historial de conversaciones en BD             | 4               |
+| 8.4 | Programar función para bloquear desde chat            | 2               |
+| 8.5 | Pruebas de comunicación y rendimiento                 | 3               |
+|     | **Subtotal HU008:**                                   | **17 horas**    |
+
+## HU009 – Bloquear usuario
+
+| ID  | Actividad                                             | Horas Estimadas |
+|-----|-------------------------------------------------------|-----------------|
+| 9.1 | Implementar opción de bloquear usuario desde perfil o chat | 2               |
+| 9.2 | Guardar lista de bloqueados en BD                     | 2               |
+| 9.3 | Evitar recepción de mensajes o solicitudes de usuarios bloqueados | 3               |
+| 9.4 | Pruebas de bloqueo y desbloqueo                       | 2               |
+|     | **Subtotal HU009:**                                   | **9 horas**     |
+
+## HU010 – Estado "Ya tengo Roomie"
+
+| ID  | Actividad                                             | Horas Estimadas |
+|-----|-------------------------------------- al enviar solicitud | 3               |
 | 7.2 | Programar recepción de notificación en el dispositivo | 3               |
 | 7.3 | Diseñar pantalla/listado de solicitudes recibidas     | 3               |
 | 7.4 | Integrar solicitudes con el perfil del usuario        | 3               |
