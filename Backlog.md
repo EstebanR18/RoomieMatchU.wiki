@@ -63,9 +63,9 @@
 | HU011       | Eliminar cuenta registrada                    | 3   |
 |             | **Total**                                     | **3 PHU** |
 
-## TAREAS
+# TAREAS
 
-### HU001 – Registro de usuario
+## HU001 – Registro de usuario
 
 | ID  | Actividad                                                      | Horas Estimadas |
 |-----|----------------------------------------------------------------|-----------------|
@@ -77,7 +77,7 @@
 | 1.6 | Pruebas unitarias y de integración                             | 2               |
 |     | **Subtotal HU001:**                                            | **17 horas**    |
 
-### HU002 – Inicio de sesión
+## HU002 – Inicio de sesión
 
 | ID  | Actividad                                             | Horas Estimadas |
 |-----|-------------------------------------------------------|-----------------|
@@ -88,7 +88,7 @@
 | 2.5 | Pruebas unitarias de login                            | 2               |
 |     | **Subtotal HU002:**                                   | **13 horas**    |
 
-### HU003 – Recuperar y cambiar contraseña
+## HU003 – Recuperar y cambiar contraseña
 
 | ID  | Actividad                                             | Horas Estimadas |
 |-----|-------------------------------------------------------|-----------------|
@@ -99,7 +99,7 @@
 | 3.5 | Pruebas de recuperación                               | 2               |
 |     | **Subtotal HU003:**                                   | **12 horas**    |
 
-### HU004 – Asignar perfil al usuario
+## HU004 – Asignar perfil al usuario
 
 | ID  | Actividad                                             | Horas Estimadas |
 |-----|-------------------------------------------------------|-----------------|
@@ -110,7 +110,7 @@
 | 4.5 | Pruebas de validación de perfil                       | 2               |
 |     | **Subtotal HU004:**                                   | **14 horas**    |
 
-### HU005 – Editar perfil personal
+## HU005 – Editar perfil personal
 
 | ID  | Actividad                                             | Horas Estimadas |
 |-----|-------------------------------------------------------|-----------------|
@@ -121,7 +121,7 @@
 | 5.5 | Pruebas de edición/eliminación                        | 2               |
 |     | **Subtotal HU005:**                                   | **12 horas**    |
 
-### HU006 – Explorar perfiles recomendados
+## HU006 – Explorar perfiles recomendados
 
 | ID  | Actividad                                             | Horas Estimadas |
 |-----|-------------------------------------------------------|-----------------|
@@ -132,7 +132,7 @@
 | 6.5 | Pruebas de navegación e interacción                   | 3               |
 |     | **Subtotal HU006:**                                   | **16 horas**    |
 
-### HU007 – Notificaciones de solicitud de Roomie
+## HU007 – Notificaciones de solicitud de Roomie
 
 | ID  | Actividad                                             | Horas Estimadas |
 |-----|-------------------------------------------------------|-----------------|
@@ -143,7 +143,7 @@
 | 7.5 | Pruebas de notificaciones                             | 2               |
 |     | **Subtotal HU007:**                                   | **14 horas**    |
 
-### HU008 – Chat en tiempo real
+## HU008 – Chat en tiempo real
 
 | ID  | Actividad                                             | Horas Estimadas |
 |-----|-------------------------------------------------------|-----------------|
@@ -154,7 +154,7 @@
 | 8.5 | Pruebas de comunicación y rendimiento                 | 3               |
 |     | **Subtotal HU008:**                                   | **17 horas**    |
 
-### HU009 – Bloquear usuario
+## HU009 – Bloquear usuario
 
 | ID  | Actividad                                             | Horas Estimadas |
 |-----|-------------------------------------------------------|-----------------|
@@ -164,7 +164,7 @@
 | 9.4 | Pruebas de bloqueo y desbloqueo                       | 2               |
 |     | **Subtotal HU009:**                                   | **9 horas**     |
 
-### HU010 – Estado "Ya tengo Roomie"
+## HU010 – Estado "Ya tengo Roomie"
 
 | ID  | Actividad                                             | Horas Estimadas |
 |-----|-------------------------------------------------------|-----------------|
@@ -173,7 +173,7 @@
 | 10.3| Pruebas de cambio de estado                           | 1               |
 |     | **Subtotal HU010:**                                   | **5 horas**     |
 
-### HU011 – Eliminar cuenta registrada
+## HU011 – Eliminar cuenta registrada
 
 | ID  | Actividad                                             | Horas Estimadas |
 |-----|-------------------------------------------------------|-----------------|
