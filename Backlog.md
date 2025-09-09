@@ -8,8 +8,9 @@
 | [HU004](HU‐004) | Asignar perfil al usuario       | 8    |          |        |          |          |          |
 | [HU005](HU‐005) | Editar perfil personal          | 5    |          |        |          |          |          |
 | [HU006](HU‐006) | Explorar perfiles recomendados  | 8    |          |          |         |          |          |
-| [HU007](HU‐007) | Notificaciones de solicitud de Roomie | 5 |          |          |         |          |          |
-| [HU008](HU‐008) | Chat en tiempo real             | 13   |          |          |          |         |          |
+| [HU007](HU‐007) | Enviar solicitud de Roomie | 5 |          |          |         |          |          |
+| [HU008](HU‐008) | Listar solicitudes de Roomie             | 13   |          |          |          |         |          |
 | [HU009](HU‐009) | Bloquear usuario                | 3    |          |          |          |         |          |
 | [HU010](HU‐010) | Estado "Ya tengo Roomie"        | 2    |          |          |         |          |          |
 | [HU011](HU‐011) | Eliminar cuenta registrada      | 3    |          |          |          |          |         |
+| [HU012](HU‐012) | Ofertar un lugar     | 5    |          |          |          |          |         |
