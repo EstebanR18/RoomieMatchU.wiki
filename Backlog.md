@@ -1,4 +1,4 @@
-## Product Backlog
+# Product Backlog
 
 | Código | HU                              | PHU* | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 |
 |--------|---------------------------------|------|----------|----------|----------|----------|----------|
@@ -15,9 +15,9 @@
 | [HU011](HU‐011) | Eliminar cuenta registrada      | 3    |          |          |          |          | X        |
 
 
-## Sprint Backlogs
+# Sprint Backlogs
 
-# Sprint 1: Autenticación y Onboarding
+## Sprint 1: Autenticación y Onboarding
 **Objetivo:** Establecer la base de la aplicación permitiendo a los usuarios crear una cuenta y acceder al sistema de forma segura.
 
 | Código | HU                  | PHU |
@@ -26,7 +26,7 @@
 | HU002  | Inicio de sesión    | 3   |
 |        | **Total**           | **8 PHU** |
 
-# Sprint 2: Gestión de Perfil Básica
+## Sprint 2: Gestión de Perfil Básica
 **Objetivo:** Permitir a los usuarios personalizar su identidad en la plataforma, gestionar su información básica y recuperar el acceso a su cuenta si es necesario.
 
 | Código | HU                              | PHU |
@@ -36,7 +36,7 @@
 | HU005  | Editar perfil personal          | 5   |
 |        | **Total**                       | **16 PHU** |
 
-# Sprint 3: Núcleo Social & Descubrimiento
+## Sprint 3: Núcleo Social & Descubrimiento
 **Objetivo:** Activar el core del negocio permitiendo a los usuarios descubrir potenciales roomies, conectarse con ellos y gestionar su estado de disponibilidad.
 
 | Código | HU                                 | PHU |
@@ -46,7 +46,7 @@
 | HU010  | Estado "Ya tengo Roomie"           | 2   |
 |        | **Total**                          | **15 PHU** |
 
-# Sprint 4: Comunicación & Moderación
+## Sprint 4: Comunicación & Moderación
 **Objetivo:** Implementar la comunicación directa entre usuarios para que puedan concretar acuerdos y darles control sobre sus interacciones con herramientas de moderación.
 
 | Código | HU                     | PHU |
@@ -55,7 +55,7 @@
 | HU009  | Bloquear usuario       | 3   |
 |        | **Total**              | **16 PHU** |
 
-# Sprint 5: Gestión de Cuenta & Pulido Final
+## Sprint 5: Gestión de Cuenta & Pulido Final
 **Objetivo:** Completar el ciclo de vida de la cuenta del usuario y dedicar tiempo a mejorar la calidad del código, la estabilidad y la experiencia general de la aplicación.
 
 | Código      | HU                                            | PHU |
