@@ -1,13 +1,14 @@
-### 🏠[Home](Home)
+### [Home](Home)
 ---
 
-### 📑 Modelo Conceptual
+### Modelo Conceptual
 - [Enunciado del proyecto](Enunciado-del-proyecto)
 - [Modelo Conceptual](Modelo-Conceptual)
 ---
-### 🔍 Análisis
+### Análisis
 - [Requerimientos Funcionales](Requerimientos)
 - [Historias de Usuario](Historias-de-Usuario)
 - [Backlog](Backlog)
 ---
+### Desarrollo
 - [Sprint Backlog](Sprint-Backlog)
