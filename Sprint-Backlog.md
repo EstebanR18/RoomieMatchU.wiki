@@ -36,11 +36,12 @@
 
 ## HU003 – Recuperar y cambiar contraseña
 
-| ID  | Actividad                                             | Horas Estimadas |
-|-----|-------------------------------------------------------|-----------------|
-| 3.1 | Crear formulario para solicitar recuperación de contraseña | 2               |
-| 3.2 | Implementar envío de enlace al correo registrado      | 3               |
-| 3.3 | Crear formulario para nueva contraseña desde enlace   | 3               |
-| 3.4 | Validar seguridad de contraseña nueva                 | 2               |
-| 3.5 | Pruebas de recuperación                               | 2               |
-|     | **Subtotal HU003:**                                   | **12 horas**    |
+| ID  | Actividad                                                         | Horas Estimadas |
+| --- | ----------------------------------------------------------------- | --------------- |
+| 3.1 | Crear formulario para solicitar recuperación de contraseña        | 2               |
+| 3.2 | Implementar envío de código al correo registrado                  | 3               |
+| 3.3 | Crear formulario para ingresar y validar el código recibido       | 3               |
+| 3.4 | Crear formulario para establecer nueva contraseña tras validación | 3               |
+| 3.5 | Validar seguridad de contraseña nueva                             | 2               |
+| 3.6 | Pruebas completas del flujo de recuperación con código            | 2               |
+|     | **Subtotal HU003:**                                               | **15 horas**    |
