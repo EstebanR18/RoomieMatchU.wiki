@@ -3,9 +3,9 @@
 
 | Código | HU                  | PHU | Responsable |
 | :----- | :------------------ | :-- |:--|
-| HU001  | Registro de usuario | 5   | |
-| HU002  | Inicio de sesión    | 3   | |
-| HU003  | Recuperar y cambiar contraseña | 3   | |
+| HU001  | Registro de usuario | 5   |Esteban |
+| HU002  | Inicio de sesión    | 3   |Valentina |
+| HU003  | Recuperar y cambiar contraseña | 3   | Esteban |
 |        | **Total**           | **11 PHU** | |
 
 ## TAREAS
