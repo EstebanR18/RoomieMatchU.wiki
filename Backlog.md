@@ -2,9 +2,9 @@
 
 | Código | HU                              | PHU* | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | Responsable|
 |--------|---------------------------------|------|----------|----------|----------|----------|----------|---------- |
-| [HU001](HU‐001) | Registro de usuario             | 5    |         |          |          |          |          | |
-| [HU002](HU‐003) | Inicio de sesión                | 3    |         |          |          |          |          | |
-| [HU003](HU‐003) | Recuperar y cambiar contraseña  | 3    |          |         |          |          |          | |
+| [HU001](HU‐001) | Registro de usuario             | 5    |    x     |          |          |          |          | |
+| [HU002](HU‐003) | Inicio de sesión                | 3    |     x    |          |          |          |          | |
+| [HU003](HU‐003) | Recuperar y cambiar contraseña  | 3    |     x     |         |          |          |          | |
 | [HU004](HU‐004) | Asignar perfil al usuario       | 8    |          |        |          |          |          | |
 | [HU005](HU‐005) | Editar perfil personal          | 5    |          |        |          |          |          | |
 | [HU006](HU‐006) | Explorar perfiles recomendados  | 8    |          |          |         |          |          | |
