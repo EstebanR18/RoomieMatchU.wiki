@@ -4,6 +4,6 @@
 
 **Asistentes:** (Developers) Luis Esteban Riaño Montiel & Valentina Rodríguez Casallas
 | HU | DEVELOPER | QUE HA HECHO? | EXISTE ALGUN BLOQUEANTE | QUE VOY A HACER |
-|---|---|---|---|---|
+|:----:|:---------:|:-------------:|:-----------------------:|:---------------:|
 | H-001| Esteban  |  Adelante backend, se dispuso el servicio `registerUser`| No hay bloqueantes  |  Pruebas en Talend y proceder con el Front |
-| H-002 | Valentina | — | — | Integrar backend existente, y exponer servicio `login` |
+| H-002 | Valentina | N.A. | N.A.| Integrar backend existente, y exponer servicio `login` |
