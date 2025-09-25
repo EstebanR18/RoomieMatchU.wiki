@@ -1,0 +1,6 @@
+## DAILY N°1 - Sprint 1
+### Fecha: 23/09/2025 Hora: 10:00
+| HU | DEVELOPER | QUE HA HECHO? | EXISTE ALGUN BLOQUEANTE | QUE VOY A HACER |
+|---|---|---|---|---|
+| H-001| Esteban  |  Adelante backend, se dispuso el servicio `registerUser`| No hay bloqueantes  |  Pruebas en Talend y proceder con el Front |
+| H-002| Valentina  |   |   |  Integrar backend existente, y exponer servicio `login` |
