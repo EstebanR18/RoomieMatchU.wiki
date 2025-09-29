@@ -7,7 +7,7 @@
 |:----:|:---------:|:-------------:|:-----------------------:|:---------------:|
 | H-001| Esteban  |  Adelante backend, se dispuso el servicio `registerUser`| No hay bloqueantes  |  Pruebas en Talend y proceder con el Front |
 | H-002 | Valentina | Adelante backend, se dispuso el servicio `login`, Adelante Front | No hay bloqueantes| Completar Front e integrar con backend |
-| H-004 | Esteban| Adelante backend, se dispuso el servicio `requestPasswordReset` y `resetPassword`| El envio del token por correo aun no funciona| Terminar envio del token por correo |
+| H-003 | Esteban| Adelante backend, se dispuso el servicio `requestPasswordReset` y `resetPassword`| El envio del token por correo aun no funciona| Terminar envio del token por correo |
 
 
 ## DAILY N°1 - Sprint 1
