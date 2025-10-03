@@ -51,5 +51,5 @@
 **Objetivo:** Permitir que el usuario gestione su información personal y configure sus preferencias dentro de la aplicación.
 | Código | HU                  | PHU | Responsable |
 | :----- | :------------------ | :-- |:--|
-| [HU004](HU‐004)  | Registro de usuario | 5   |Esteban |
-| [HU005](HU‐005)  | Inicio de sesión    | 3   |Valentina |
+| [HU004](HU‐004)  | Registro de usuario | 8   |Valentina |
+| [HU005](HU‐005)  | Inicio de sesión    | 5   |Esteban|
