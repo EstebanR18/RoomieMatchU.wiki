@@ -23,7 +23,7 @@
 |     | **Subtotal HU001:**                                            | **17 horas**    |
 
 
-## HU002 – Inicio de sesión
+### HU002 – Inicio de sesión
 
 | ID  | Actividad                                             | Horas Estimadas |
 |-----|-------------------------------------------------------|-----------------|
@@ -34,7 +34,7 @@
 | 2.5 | Pruebas unitarias de login                            | 2               |
 |     | **Subtotal HU002:**                                   | **13 horas**    |
 
-## HU003 – Recuperar y cambiar contraseña
+### HU003 – Recuperar y cambiar contraseña
 
 | ID  | Actividad                                                         | Horas Estimadas |
 | --- | ----------------------------------------------------------------- | --------------- |
@@ -53,3 +53,30 @@
 | :----- | :------------------ | :-- |:--|
 | [HU004](HU‐004)  | Registro de usuario | 8   |Valentina |
 | [HU005](HU‐005)  | Inicio de sesión    | 5   |Esteban|
+|        | **Total**           | **13 PHU** | |
+
+## TAREAS
+
+### HU004 – Asignar perfil al usuario
+
+| ID  | Actividad                                                                 | Horas Estimadas |
+|-----|---------------------------------------------------------------------------|-----------------|
+| 4.1 | Crear pantalla inicial para elegir tipo de perfil (“Busco un lugar” / “Tengo un lugar”) | 2 |
+| 4.2 | Diseñar formularios dinámicos según el tipo de perfil elegido            | 3 |
+| 4.3 | Implementar validación de campos obligatorios (foto, edad, presupuesto, barrio, hábitos) | 3 |
+| 4.4 | Guardar perfil y datos en la base de datos al completar el formulario    | 2 |
+| 4.5 | Mostrar mensajes de error si faltan campos obligatorios                  | 1 |
+|     | **Subtotal HU004:**                                                      | **11 horas**    |
+
+
+
+### HU005 – Editar perfil personal
+
+| ID  | Actividad                                                               | Horas Estimadas |
+|-----|-------------------------------------------------------------------------|-----------------|
+| 5.1 | Crear pantalla para visualizar y editar los datos actuales del usuario | 2 |
+| 5.2 | Implementar actualización de datos en backend y front                  | 3 |
+| 5.3 | Validar que los campos obligatorios no queden vacíos                   | 1 |
+| 5.4 | Permitir cambio de tipo de perfil y recarga del formulario correspondiente | 2 |
+|     | **Subtotal HU005:**                                                    | **8 horas**     |
+
