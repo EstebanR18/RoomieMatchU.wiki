@@ -45,3 +45,11 @@
 | 3.5 | Validar seguridad de contraseña nueva                             | 2               |
 | 3.6 | Pruebas completas del flujo de recuperación con código            | 2               |
 |     | **Subtotal HU003:**                                               | **15 horas**    |
+
+
+# Sprint 2: Perfil y Preferencias del Usuario
+**Objetivo:** Permitir que el usuario gestione su información personal y configure sus preferencias dentro de la aplicación.
+| Código | HU                  | PHU | Responsable |
+| :----- | :------------------ | :-- |:--|
+| [HU004](HU‐004)  | Registro de usuario | 5   |Esteban |
+| [HU005](HU‐005)  | Inicio de sesión    | 3   |Valentina |
