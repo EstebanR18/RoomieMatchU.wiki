@@ -1,3 +1,13 @@
+## DAILY N°3 - Sprint 2
+### Fecha: 14/10/2025 Hora: 13:00
+**Invitados:** N.A.
+
+**Asistentes:** (Developers) Luis Esteban Riaño Montiel & Valentina Rodríguez Casallas
+| HU | DEVELOPER | QUE HA HECHO? | EXISTE ALGUN BLOQUEANTE | QUE VOY A HACER |
+|:----:|:---------:|:-------------:|:-----------------------:|:---------------:|
+| H-004| Valentina | Avance en desarrollo del frontend | Ninguno | Finalizar el frontend e integrar con el backend.  |
+| H-005 | Esteban | No se ha realizado avance | Ninguno | Finalizar el frontend e integrar con el backend.  |
+
 ## DAILY N°2 - Sprint 2
 ### Fecha: 30/09/2025 Hora: 10:00
 **Invitados:** N.A.
