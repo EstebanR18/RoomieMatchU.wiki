@@ -1,3 +1,13 @@
+## DAILY N°4 - Sprint 2
+### Fecha: 16/10/2025 Hora: 9:20
+**Invitados:** N.A.
+
+**Asistentes:** (Developers) Luis Esteban Riaño Montiel & Valentina Rodríguez Casallas
+| HU | DEVELOPER | QUE HA HECHO? | EXISTE ALGUN BLOQUEANTE | QUE VOY A HACER |
+|:----:|:---------:|:-------------:|:-----------------------:|:---------------:|
+| H-004| Valentina | Avance en maquetación del formulario y validaciones básicas en frontend, Mockups de perfil | No |  Completar validaciones y conectar con servicios del backend |
+| H-005 | Esteban |Implementación de componentes visuales y estructura del formulario |No |  Ajustar estilos y probar flujo completo desde frontend |
+
 ## DAILY N°3 - Sprint 2
 ### Fecha: 14/10/2025 Hora: 13:00
 **Invitados:** N.A.
