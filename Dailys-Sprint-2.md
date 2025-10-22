@@ -2,7 +2,7 @@
 ---
 
 ## DAILY N°6 - Sprint 2
-### Fecha: 18/10/2025 Hora: 9:15  
+### Fecha: 18/10/2025 Hora: 13:30  
 **Invitados:** N.A.  
 **Asistentes:** (Developers) Luis Esteban Riaño Montiel & Valentina Rodríguez Casallas
 
@@ -14,7 +14,7 @@
 ---
 
 ## DAILY N°5 - Sprint 2
-### Fecha: 17/10/2025 Hora: 10:30  
+### Fecha: 17/10/2025 Hora: 13:30  
 **Invitados:** N.A.  
 **Asistentes:** (Developers) Luis Esteban Riaño Montiel & Valentina Rodríguez Casallas
 
