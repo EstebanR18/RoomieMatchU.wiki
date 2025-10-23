@@ -1,0 +1,9 @@
+## DAILY N°1 - Sprint 3
+### Fecha: 21/10/2025 Hora: 10:00  
+**Invitados:** N.A.  
+**Asistentes:** (Developers) Luis Esteban Riaño Montiel & Valentina Rodríguez Casallas
+
+| HU | DEVELOPER | ¿QUÉ HA HECHO? | ¿EXISTE ALGÚN BLOQUEANTE? | ¿QUÉ VA A HACER? |
+|:----:|:---------:|:--------------:|:--------------------------:|:----------------:|
+| H-005 _(Deuda técnica)_ | Esteban| Revisión del backend completado en el sprint anterior. Se verificó la conexión con el servicio de actualización de perfil y se preparó la estructura del formulario en Compose. | No | Implementar funcionalidad completa de edición en frontend y probar el flujo de guardado. |
+| H-006 | Esteban | Se definió la estructura base de la pantalla para explorar perfiles recomendados y se revisaron los endpoints disponibles en el backend. |No | Avanzar en el diseño funcional del carrusel de recomendaciones e iniciar la integración con datos simulados. |
