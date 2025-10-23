@@ -13,7 +13,8 @@
 ### Desarrollo
 - [Sprint Backlog](Sprint-Backlog)
 - [Sprint Review](Sprint-Review)
-- **Sprint Retrospective**
+
+#### **Sprint Retrospective**
   - [Sprint 1](https://github.com/users/EstebanR18/projects/3/views/1)
   - [Sprint 2](https://github.com/users/EstebanR18/projects/3/views/4)
 ---
