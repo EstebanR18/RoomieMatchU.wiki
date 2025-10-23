@@ -83,6 +83,9 @@ El objetivo principal del Sprint 2 fue permitir que los usuarios gestionen su in
 - Subida exitosa de fotos y datos personales mediante peticiones REST
 
 ## Demostración
+
+[Video Demostracion Sprint 2](https://drive.google.com/file/d/1Vj1IisDZudK1aB7uMjNtAxei6NOApP0f/view?usp=sharing)
+
 Durante la sesión se presentó:
 - Creación exitosa del perfil "Busco un lugar", con validación de edad y subida de fotos
 - Creación del perfil "Tengo un lugar", resolviendo el error de campo fotoPerfil y validando la estructura del request
