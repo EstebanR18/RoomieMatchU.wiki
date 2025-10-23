@@ -7,7 +7,7 @@
 | [HU003](HU‐003) | Recuperar y cambiar contraseña  | 3    |     X     |         |          |          |          | Esteban |
 | [HU004](HU‐004) | Asignar perfil al usuario       | 8    |          |   X     |          |          |          |Valentina |
 | [HU005](HU‐005) | Editar perfil personal          | 5    |          |    X    |          |          |          | Esteban |
-| [HU006](HU‐006) | Explorar perfiles recomendados  | 8    |          |          |     X    |          |          | Esteban |
+| [HU006](HU‐006) | Explorar perfiles recomendados  | 13    |          |          |     X    |          |          | Esteban |
 | [HU007](HU‐007) | Enviar solicitud de Roomie | 5 |          |          |     X    |          |          | Valentina|
 | [HU008](HU‐008) | Listar solicitudes de Roomie             | 13   |          |          |          |    X     |    |Valentina       |
 | [HU009](HU‐009) | Bloquear usuario                | 3    |          |          |          |    X     |          | Esteban|
