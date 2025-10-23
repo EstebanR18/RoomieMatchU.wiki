@@ -12,6 +12,8 @@
 ---
 ### Desarrollo
 - [Sprint Backlog](Sprint-Backlog)
+- [Sprint Review](Sprint-Review)
+- [Sprint Retrospective](Sprint-Retrospective)
 ---
 ### Seguimiento
 - [Dailys Sprint 1](Dailys-Sprint-1)
