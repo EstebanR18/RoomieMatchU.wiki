@@ -5,7 +5,7 @@
 |-------|---------|
 | **Fecha** | 27/09/2025 |
 | **Hora** | 10:00 a.m. |
-| **Participantes** | Developers: Luis Esteban Riaño Montiel, Valentina Rodríguez Casallas<br>Invitados: N.A. |
+| **Participantes** | Developers: Luis Esteban Riaño Montiel, Valentina Rodríguez Casallas <br>Invitados: N.A. |
 
 ## Objetivo del Sprint
 El objetivo principal del Sprint 1 fue implementar el flujo completo de registro, inicio de sesión y recuperación de contraseña, garantizando la conexión entre el frontend y backend bajo el módulo de autenticación del sistema RoomieMatchU.
