@@ -80,3 +80,40 @@
 | 5.4 | Permitir cambio de tipo de perfil y recarga del formulario correspondiente | 2 |
 |     | **Subtotal HU005:**                                                    | **8 horas**     |
 
+
+# Sprint 3: Recomendaciones e Interacciones entre Usuarios
+**Objetivo:** Implementar la visualización de perfiles o lugares recomendados según el tipo de usuario y permitir la interacción básica (enviar solicitud, rechazar, retroceder). Además, completar la deuda técnica pendiente del Sprint 2.
+| Código | HU                  | PHU | Responsable |
+| :----- | :------------------ | :-- |:--|
+| [HU005](HU‐005)  | Editar perfil personal _(deuda técnica del Sprint 2)_ | 5   |Esteban|
+| [HU006](HU‐006)  | Explorar perfiles o lugares recomendados | 13   |Esteban|
+|        | **Total**           | **18 PHU** | |
+
+### Deuda Técnica del Sprint 2
+
+| HU | Descripción | Estado anterior | Acciones pendientes|
+|-- | -- | -- | --|
+HU005 | Editar perfil personal (Tengo un lugar) | Backend completado y probado. Diseño del frontend finalizado, pero sin implementación funcional. | Implementar en Jetpack Compose la lógica completa del formulario y conexión con los endpoints existentes. Probar flujo completo de edición y actualización.|
+
+## TAREAS
+
+### HU005 – Editar perfil personal _(Deuda técnica del Sprint 2)_
+
+| ID  | Actividad                                                               | Horas Estimadas |
+|-----|-------------------------------------------------------------------------|-----------------|
+| 5.1 | Implementar pantalla funcional de edición de perfil en Jetpack Compose | 3 |
+| 5.2 | Conectar los campos con el ViewModel y endpoints del backend                 | 2 |
+| 5.3 | Validar edición de campos obligatorios y guardar cambios                 | 2 |
+| 5.4 | Probar flujo completo (actualización exitosa, errores y recarga) | 1 |
+|     | **Subtotal HU005:**                                                    | **8 horas**     |
+
+### HU006 – Explorar perfiles o lugares recomendados
+
+| ID  | Actividad                                                               | Horas Estimadas |
+|-----|-------------------------------------------------------------------------|-----------------|
+| 6.1 | Diseñar interfaz en Compose con carrusel de recomendaciones | 3 |
+| 6.2 | Implementar lógica de carga de perfiles según tipo de usuario y recomendacion | 8 |
+| 6.3 | Implementar acciones (enviar solicitud, rechazar, retroceder) | 3 |
+| 6.4 | Conectar la vista con el backend y guardar interacciones | 2 |
+| 6.5 | Pruebas de usabilidad y rendimiento | 2 |
+|     | **Subtotal HU005:**                                                    | **18 horas**     |
