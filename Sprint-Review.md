@@ -86,12 +86,6 @@ El objetivo principal del Sprint 2 fue permitir que los usuarios gestionen su in
 
 [Video Demostracion Sprint 2](https://drive.google.com/file/d/1Vj1IisDZudK1aB7uMjNtAxei6NOApP0f/view?usp=sharing)
 
-Durante la sesión se presentó:
-- Creación exitosa del perfil "Busco un lugar", con validación de edad y subida de fotos
-- Creación del perfil "Tengo un lugar", resolviendo el error de campo fotoPerfil y validando la estructura del request
-- Sincronización correcta con el backend, generando registros en base de datos y subiendo imágenes a S3
-- Vista preliminar del diseño de la pantalla Editar Perfil en frontend
-
 ## Deuda Técnica
 | Código | Descripción | Impacto | Plan de Acción |
 |--------|-------------|---------|----------------|
