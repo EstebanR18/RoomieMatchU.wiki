@@ -15,7 +15,7 @@
 - [Sprint Review](Sprint-Review)
 - **Retrospective**
   - [Sprint 1 Retrospective](https://github.com/users/EstebanR18/projects/3/views/1)
-  - [Sprint 2 Retrospective]()
+  - [Sprint 2 Retrospective](https://github.com/users/EstebanR18/projects/5/views/1)
 ---
 ### Seguimiento
 - [Dailys Sprint 1](Dailys-Sprint-1)
