@@ -3,24 +3,38 @@
 
 ### Modelo Conceptual
 - [Enunciado del proyecto](Enunciado-del-proyecto)
+
 - [Modelo Conceptual](Modelo-Conceptual)
 ---
 ### Análisis
+
 - [Requerimientos Funcionales](Requerimientos)
+
 - [Historias de Usuario](Historias-de-Usuario)
 - [Backlog](Backlog)
 ---
 ### Desarrollo
-- [Sprint Backlog](Sprint-Backlog)
+
+- **Sprint Backlog**
+
   - [Sprint 1 Backlog](Sprint-1-Backlog)
+
   - [Sprint 2 Backlog](Sprint-2-Backlog)
+
   - [Sprint 3 Backlog](Sprint-3-Backlog)
+
 - [Sprint Review](Sprint-Review)
+
 - **Retrospective**
+
   - [Sprint 1 Retrospective](https://github.com/users/EstebanR18/projects/3/views/1)
+
   - [Sprint 2 Retrospective](https://github.com/users/EstebanR18/projects/5/views/1)
 ---
 ### Seguimiento
+
 - [Dailys Sprint 1](Dailys-Sprint-1)
+
 - [Dailys Sprint 2](Dailys-Sprint-2)
+
 - [Dailys Sprint 3](Dailys-Sprint-3)
