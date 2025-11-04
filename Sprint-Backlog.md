@@ -1,14 +1,3 @@
-# Sprint 1: Autenticación y Onboarding
-**Objetivo:** Establecer la base de la aplicación permitiendo a los usuarios crear una cuenta y acceder al sistema de forma segura.
-
-| Código | HU                  | PHU | Responsable |
-| :----- | :------------------ | :-- |:--|
-| [HU001](HU‐001)  | Registro de usuario | 5   |Esteban |
-| [HU002](HU‐002)  | Inicio de sesión    | 3   |Valentina |
-| [HU003](HU‐003)  | Recuperar y cambiar contraseña | 3   | Esteban |
-|        | **Total**           | **11 PHU** | |
-
-
 
 # Sprint 2: Perfil y Preferencias del Usuario
 **Objetivo:** Permitir que el usuario gestione su información personal y configure sus preferencias dentro de la aplicación.
