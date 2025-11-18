@@ -1,5 +1,5 @@
 ## DAILY N°8 - Sprint 3  
-### Fecha: 18/11/2025 Hora: 9:45  
+### Fecha: 18/11/2025 Hora: 9:30  
 **Invitados:** N.A.  
 **Asistentes:** (Developers) Luis Esteban Riaño Montiel & Valentina Rodríguez Casallas  
 
