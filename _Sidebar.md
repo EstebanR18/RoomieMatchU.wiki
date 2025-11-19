@@ -24,8 +24,10 @@
 
   - [Sprint 3 Backlog](Sprint-3-Backlog)
 
-- [Sprint Review](Sprint-Review)
+- **Sprint Review**
+
   - [Sprint 1 Review](Sprint-1-Review)
+
   - [Sprint 2 Review](Sprint-2-Review)
 
 - **Retrospective**
