@@ -1,5 +1,5 @@
 # Sprint 3: Recomendaciones e Interacciones entre Usuarios
-**Objetivo:** Implementar la visualización de perfiles o lugares recomendados y permitir la interacción básica (enviar solicitud, rechazar, retroceder). Además, completar la deuda técnica pendiente del Sprint 2.
+**Objetivo:** Implementar la visualización de perfiles o lugares recomendados y permitir la interacción básica (like, rechazar, retroceder). Además, completar la deuda técnica pendiente del Sprint 2.
 
 | Código | HU                  | PHU | Responsable |
 | :----- | :------------------ | :-- |:--|
