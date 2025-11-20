@@ -38,7 +38,7 @@ En este sprint se probó el flujo completo del módulo de recomendaciones, valid
 - Comportamiento adecuado cuando no hay más perfiles disponibles.
 - Transiciones visuales coherentes con la aplicación.
 
-*(Video disponible bajo solicitud interna del equipo.)*
+[Demostracion Sprint 3](https://drive.google.com/file/d/1NCMN71PLsqEZfQYiT36vfSNOQ3bHlQjA/view?usp=sharing)
 
 ## Deuda Técnica
 En este sprint **no queda deuda técnica pendiente**, ya que:
