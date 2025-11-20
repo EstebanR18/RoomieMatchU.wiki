@@ -1,5 +1,6 @@
 <img width="946" height="965" alt="Diagrama de despliegue Roomie" src="https://github.com/user-attachments/assets/216c3db5-1c4c-4f47-a34f-7a48d7156304" />
 
+***
 El diagrama de despliegue describe la arquitectura física de la solución RoomieMatchU, mostrando cómo se distribuyen los componentes entre los distintos nodos de ejecución y cómo se comunican entre sí. Este modelo permite visualizar la interacción entre la aplicación móvil, los servicios backend y la infraestructura utilizada para almacenamiento de datos y recursos multimedia.
 
 El sistema adopta una arquitectura distribuida en la cual el procesamiento se reparte entre:
