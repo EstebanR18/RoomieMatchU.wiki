@@ -14,6 +14,11 @@
 
 - [Backlog](Backlog)
 ---
+### Diseño UML de la Solución
+
+- [Diagrama de Despliegue](Diagrama-de-Despliegue)
+
+---
 ### Desarrollo
 
 - **Sprint Backlog**
